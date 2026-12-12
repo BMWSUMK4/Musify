@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Drop-in replacement for [NavigationBar] with a glass look.
 /// Set `extendBody: true` on the parent Scaffold so content shows through.
